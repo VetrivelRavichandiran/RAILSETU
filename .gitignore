@@ -1,0 +1,42 @@
+# Generated knowledge cache. Rebuilt from datasets/ on first use.
+backend/data/knowledge/
+
+# Read-only dataset audit output.
+DATASET_AUDIT.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+backend/venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node / Next.js
+node_modules/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+.next/
+
+# Local databases and logs
+*.db
+*.db-journal
+*.sqlite3
+backend/*.db
+*.log
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env.local
+frontend/.env
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,820 +1,520 @@
 
 <!-- ========================================================= -->
-<!--                         RAILSETU                          -->
+<!--                       RAILSETU                            -->
 <!-- ========================================================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,35:0F766E,70:0891B2,100:2563EB&text=RAILSETU&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Connecting%20Journeys.%20Predicting%20Tomorrow.&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
+<a href="https://github.com/VetrivelRavichandiran/RAILSETU">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:080B1A,35:101D3D,70:173B66,100:542A83&text=RAILSETU&fontColor=FFFFFF&fontSize=82&fontAlignY=43&desc=CONNECTING%20JOURNEYS.%20PREDICTING%20TOMORROW.&descSize=17&descAlignY=63&animation=fadeIn&stroke=00E5FF&strokeWidth=1" width="100%" alt="RAILSETU banner"/>
+</a>
 
-### 🚆 Intelligent Railway Infrastructure. Powered by AI.
+<br/>
 
-**An AI-powered railway intelligence ecosystem combining real-time tracking, predictive analytics, community intelligence and autonomous AI assistance into one unified platform.**
+### Intelligent Railway Infrastructure. One Connected Experience.
+
+<p>
+  <a href="https://railsetu-amber.vercel.app/">
+    <img src="https://img.shields.io/badge/EXPLORE%20LIVE%20DEMO-00D9FF?style=for-the-badge&logo=vercel&logoColor=07111F" alt="Live Demo"/>
+  </a>
+  <a href="https://railsetu-api.onrender.com/docs">
+    <img src="https://img.shields.io/badge/API%20DOCUMENTATION-8B5CF6?style=for-the-badge&logo=fastapi&logoColor=white" alt="API Docs"/>
+  </a>
+  <a href="https://github.com/VetrivelRavichandiran/RAILSETU">
+    <img src="https://img.shields.io/badge/SOURCE%20CODE-171923?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/NEXT.JS-15.1-FFFFFF?style=flat-square&logo=next.js&logoColor=black"/>
+  <img src="https://img.shields.io/badge/REACT-19-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/TYPESCRIPT-5.7-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FASTAPI-0.115-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PYTHON-3.12-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TAILWIND-3.4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/AI%20POWERED-YES-8B5CF6?style=flat-square"/>
+  <img src="https://img.shields.io/badge/AI%20RAILWAY%20TOOLS-15-00C9A7?style=flat-square"/>
+  <img src="https://img.shields.io/badge/LANGUAGES-5-00D9FF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/TESTS-249%20PASSING-22C55E?style=flat-square"/>
+  <img src="https://img.shields.io/badge/LICENSE-MIT-F59E0B?style=flat-square"/>
+</p>
+
+<br/>
+
+**RAILSETU** is a full-stack, AI-powered railway intelligence platform designed to transform the way people interact with Indian Railways.
+
+Track trains, check PNR status, predict delays, understand crowd conditions, explore railway networks, simulate disruptions, and interact with a multilingual AI assistant — all through one unified platform.
 
 <br/>
 
 <a href="https://railsetu-amber.vercel.app/">
-<img src="https://img.shields.io/badge/🌐_EXPLORE_LIVE_DEMO-Visit_RAILSETU-0D9488?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OPEN%20RAILSETU%20LIVE-Experience%20the%20Platform-00D9FF?style=for-the-badge&labelColor=10172A" alt="Open RAILSETU"/>
 </a>
-<a href="https://railsetu-api.onrender.com/docs">
-<img src="https://img.shields.io/badge/⚡_API_DOCUMENTATION-Swagger-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-</a>
-
-<br/><br/>
-
-![Next.js](https://img.shields.io/badge/Next.js-15.1-black?style=flat-square&logo=next.js)
-![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript)
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?style=flat-square&logo=fastapi)
-![Tailwind](https://img.shields.io/badge/Tailwind-3.4-38B2AC?style=flat-square&logo=tailwindcss)
-
-![Tests](https://img.shields.io/badge/Tests-249_Passing-brightgreen?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
-![Status](https://img.shields.io/badge/Project-Developed-success?style=flat-square)
-
-<br/>
-
-**Developed by [Vetrivel Ravichandiran](https://github.com/VetrivelRavichandiran)**
-
-[Live Application](https://railsetu-amber.vercel.app/) ·
-[GitHub Profile](https://github.com/VetrivelRavichandiran) ·
-[Backend API](https://railsetu-api.onrender.com/docs)
 
 </div>
 
 ---
 
-# 📑 Table of Contents
+## 🔷 THE VISION
 
-- [Overview](#-overview)
-- [The Problem](#-the-problem)
-- [Our Solution](#-our-solution)
-- [Core Capabilities](#-core-capabilities)
-- [System Architecture](#-system-architecture)
-- [How RAILSETU Works](#-how-railsetu-works)
-- [AI Intelligence Engine](#-ai-intelligence-engine)
-- [Railway Digital Twin](#-railway-digital-twin)
-- [Technology Stack](#-technology-stack)
-- [Live Deployment](#-live-deployment)
-- [API Architecture](#-api-architecture)
-- [Database Design](#-database-design)
-- [Security Architecture](#-security-architecture)
-- [Installation & Setup](#-installation--setup)
-- [Environment Configuration](#-environment-configuration)
-- [Testing & Validation](#-testing--validation)
-- [Project Structure](#-project-structure)
-- [Development Roadmap](#-development-roadmap)
-- [Contributing](#-contributing)
-- [License](#-license)
-- [Acknowledgments](#-acknowledgments)
-- [Connect](#-connect)
+Railway information is often distributed across multiple services, interfaces, and information channels.
+
+RAILSETU brings these experiences together into a unified railway intelligence ecosystem.
+
+Rather than simply displaying railway information, the platform combines:
+
+- **Live Intelligence** — Access train-running information and railway data.
+- **Predictive Intelligence** — Estimate delays and understand potential disruptions.
+- **Community Intelligence** — Collect crowd reports and community observations.
+- **Artificial Intelligence** — Provide conversational railway assistance through specialized tools.
+- **Network Intelligence** — Visualize railway infrastructure and simulate disruption propagation.
+
+### The Core Philosophy
+
+> Every piece of information should communicate what it represents, where it comes from, and whether it is live, predicted, or community-reported.
+
+RAILSETU prioritizes transparent data provenance. When information is unavailable, the platform communicates that clearly instead of inventing a result.
 
 ---
 
-# 🚀 Overview
+## 🟦 PLATFORM CAPABILITIES
 
-**RAILSETU** is a full-stack, AI-powered railway intelligence platform designed to transform the way passengers interact with India's railway ecosystem.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Traditional railway applications primarily provide isolated services such as train tracking, PNR enquiry and journey information.
+### 🚆 Live Train Intelligence
 
-RAILSETU takes a different approach.
+- Running status and train position
+- Route progress and delay information
+- Timeline-based train visualization
+- Live-data availability indicators
 
-It combines multiple intelligence layers into one connected ecosystem:
+</td>
+<td width="50%" valign="top">
 
-- Real-time railway information.
-- Predictive delay intelligence.
-- Community-driven crowd sensing.
-- AI-powered railway assistance.
-- Railway network visualization.
-- Digital Twin simulation.
-- Intelligent journey management.
-- Railway operations analytics.
+### 🎫 PNR Intelligence
 
-The platform is designed around one important principle:
+- PNR status enquiry
+- Coach and berth information
+- Chart status and boarding details
+- Explicit unavailable states
 
-> **Information should not just tell passengers what is happening. It should help them understand what may happen next.**
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-RAILSETU combines operational information, predictive intelligence and conversational AI to create a more connected railway experience.
+### 📊 Predictive Delay Intelligence
 
-## 🌐 Explore the Platform
+- Model-based delay forecasts
+- Confidence scores
+- ETA and punctuality predictions
+- Transparent prediction methodology
 
-| Platform Component | Access |
-|---|---|
-| Passenger Application | [Launch RAILSETU](https://railsetu-amber.vercel.app/) |
-| Backend API | [API Server](https://railsetu-api.onrender.com) |
-| Swagger Documentation | [Explore API](https://railsetu-api.onrender.com/docs) |
-| ReDoc Documentation | [Explore ReDoc](https://railsetu-api.onrender.com/redoc) |
+</td>
+<td width="50%" valign="top">
 
----
+### 👥 CrowdSense
 
-# 🎯 The Problem
+- Community crowd reports
+- Train and station crowd information
+- Trust scoring
+- Crowd hotspots and alerts
 
-Railway passengers frequently encounter several information-related challenges.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-| Challenge | Existing Limitation |
-|---|---|
-| Train Tracking | Information can be fragmented across services. |
-| Delay Awareness | Passengers may discover delays too late. |
-| Crowd Information | Limited visibility into real-world crowd conditions. |
-| Journey Planning | Multiple disconnected information sources. |
-| Railway Assistance | Difficulty accessing contextual railway information. |
-| Network Disruptions | Limited understanding of how disruptions affect connected routes. |
+### 🗺️ Railway Intelligence Map
 
-### The Missing Layer: Railway Intelligence
+- Railway stations and routes
+- Live train markers
+- Unified railway visualization
+- Data provenance indicators
 
-RAILSETU introduces an integrated intelligence layer that connects these disconnected information experiences.
+</td>
+<td width="50%" valign="top">
 
-Instead of treating every railway service independently, the platform brings them together through a unified architecture.
-
----
-
-# 💡 Our Solution
-
-RAILSETU is built around four interconnected intelligence pillars.
-
-<details>
-<summary><b>01 — Operational Intelligence</b></summary>
-
-Real-time railway information, train tracking, PNR enquiry, station information and railway network visibility.
-
-</details>
-
-<details>
-<summary><b>02 — Predictive Intelligence</b></summary>
-
-Delay prediction, ETA intelligence, punctuality analysis and railway disruption simulation.
-
-</details>
-
-<details>
-<summary><b>03 — Community Intelligence</b></summary>
-
-Passenger-generated crowd reports, railway condition updates, trust scoring and community moderation.
-
-</details>
-
-<details>
-<summary><b>04 — Conversational Intelligence</b></summary>
-
-A multilingual AI assistant with railway-specific tools, contextual responses and dataset-grounded knowledge.
-
-</details>
-
----
-
-# ✨ Core Capabilities
-
-## 🚂 1. Intelligent Train Tracking
-
-- Train running status.
-- Route and station progress.
-- Delay information.
-- Tracking timelines.
-- Historical tracking snapshots.
-- Source-aware information presentation.
-
-## 🎫 2. PNR Intelligence
-
-- PNR status enquiry.
-- Coach and berth information.
-- Chart preparation status.
-- Boarding details.
-- Transparent unavailable-data states.
-
-## 📊 3. Predictive Delay Intelligence
-
-- Delay forecasting.
-- Estimated arrival intelligence.
-- Punctuality analysis.
-- Confidence score presentation.
-- Prediction methodology transparency.
-
-## 👥 4. CrowdSense
-
-Community-driven railway crowd intelligence.
-
-- Passenger crowd reports.
-- Train and station crowd information.
-- Crowd hotspots.
-- Community alerts.
-- Trust scoring.
-- Report moderation.
-
-## 🗺️ 5. Unified Railway Intelligence Map
-
-A unified geographical visualization layer featuring:
-
-- Railway stations.
-- Railway routes.
-- Train markers.
-- Railway network visibility.
-- Operational information.
-- Data provenance indicators.
-
-## 🧠 6. Multilingual AI Assistant
-
-An intelligent railway assistant supporting:
+### 🧠 Multilingual AI Assistant
 
 - English
 - Hindi
 - Tamil
 - Kannada
 - Telugu
+- 15 specialized railway tools
 
-Key capabilities:
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-- Railway-related conversational assistance.
-- Context-aware railway information.
-- 15 railway-specific tools.
-- Dataset-grounded knowledge retrieval.
-- Multiple AI provider integration.
-- Streaming conversational responses.
+### 🎭 Railway Digital Twin
 
-## 🎭 7. Railway Digital Twin
+- 3D railway delay simulation
+- Disruption propagation modelling
+- Network-level visualization
+- Simulation history
 
-A simulation-oriented railway intelligence component.
+</td>
+<td width="50%" valign="top">
 
-- 3D railway network visualization.
-- Delay propagation simulation.
-- Disruption impact analysis.
-- Network-level visualization.
-- Simulation history.
+### 📍 Smart Journey Management
 
-## 📍 8. Smart Journey Management
+- Save journeys
+- Tracking subscriptions
+- Notifications
+- User preferences and favorites
 
-- Save journeys.
-- Track selected trains.
-- Journey subscriptions.
-- Notification preferences.
-- Favorite trains and stations.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-## 🏢 9. Railway Operations Centre
+### 🏢 Operations Intelligence Centre
 
-An operations-oriented dashboard providing:
+- Network analytics
+- Delay monitoring
+- Station-level information
+- Operational alerts
 
-- Network analytics.
-- Delay monitoring.
-- Station-level information.
-- Operational alerts.
-- Railway intelligence visualization.
+</td>
+<td width="50%" valign="top">
 
-## 📚 10. Railway Knowledge Layer
+### 🔐 Secure Passenger Experience
 
-A structured knowledge system featuring:
+- Email verification
+- Password reset
+- JWT authentication
+- Refresh token rotation
+- Role-based access control
 
-- Dataset-grounded reference information.
-- Multilingual railway glossary.
-- Railway terminology.
-- Safety rules.
-- Contextual reference retrieval.
-
-## 🔐 11. Secure Authentication
-
-- User registration.
-- Email verification.
-- Login and logout.
-- JWT authentication.
-- Refresh token rotation.
-- Password recovery.
-- Passenger and administrator roles.
+</td>
+</tr>
+</table>
 
 ---
 
-# 🏗️ System Architecture
+## 🟪 SYSTEM ARCHITECTURE
 
-RAILSETU follows a modular, full-stack architecture that separates user interaction, business logic, data persistence and external intelligence providers.
-
-## High-Level Architecture
+RAILSETU follows a layered full-stack architecture connecting the passenger interface, backend intelligence services, database, and external integrations.
 
 ```mermaid
 flowchart TB
-
-    USER["👤 Passenger / Administrator"]
+    USER(["👤 Passenger / Operator"])
 
     subgraph FRONTEND["PRESENTATION LAYER"]
-        UI["Next.js 15 + React 19"]
-        PAGES["Passenger Dashboard<br/>Tracking • PNR • Map<br/>Assistant • Digital Twin"]
-        AUTH["Authentication Context"]
+        WEB["Next.js 15"]
+        REACT["React 19 + TypeScript"]
+        UI["Tailwind CSS + Framer Motion"]
+        MAP["Railway Dashboard & Maps"]
     end
 
-    subgraph BACKEND["APPLICATION LAYER"]
+    subgraph BACKEND["APPLICATION & INTELLIGENCE LAYER"]
         API["FastAPI REST API"]
-        SERVICES["Business Logic & Services"]
-        SECURITY["JWT • Validation • Rate Limiting"]
-        AI["AI Orchestration Engine"]
+        AUTH["Authentication & Authorization"]
+        RAIL["Railway Domain Services"]
+        PRED["Prediction Engine"]
+        CROWD["CrowdSense Services"]
+        TWIN["Digital Twin Engine"]
+        AI["AI Assistant Orchestrator"]
+        KNOW["Knowledge Layer"]
     end
 
     subgraph DATA["DATA LAYER"]
-        DB[("PostgreSQL / SQLite")]
         ORM["SQLAlchemy Async ORM"]
-        KNOWLEDGE["Railway Knowledge Layer"]
+        DB[("SQLite / PostgreSQL")]
     end
 
-    subgraph EXTERNAL["EXTERNAL INTELLIGENCE"]
-        RAIL["RailRadar API"]
-        GEMINI["Google Gemini"]
-        CF["Cloudflare AI"]
-        OR["OpenRouter"]
-        SMTP["SMTP Email"]
+    subgraph EXTERNAL["EXTERNAL INTEGRATIONS"]
+        RR["RailRadar API"]
+        LLM["Gemini / Cloudflare / OpenRouter"]
+        SMTP["SMTP Email Service"]
     end
 
-    USER --> UI
-    UI --> PAGES
-    UI --> AUTH
+    USER --> WEB
+    WEB --> REACT
+    REACT --> UI
+    REACT --> MAP
+    WEB --> API
 
-    PAGES --> API
-    AUTH --> API
+    API --> AUTH
+    API --> RAIL
+    API --> PRED
+    API --> CROWD
+    API --> TWIN
+    API --> AI
+    API --> KNOW
 
-    API --> SECURITY
-    SECURITY --> SERVICES
-    SERVICES --> ORM
+    AUTH --> ORM
+    RAIL --> ORM
+    PRED --> ORM
+    CROWD --> ORM
+    TWIN --> ORM
+    KNOW --> ORM
     ORM --> DB
 
-    SERVICES --> AI
-    SERVICES --> KNOWLEDGE
+    RAIL --> RR
+    AI --> LLM
+    AUTH --> SMTP
 
-    AI --> GEMINI
-    AI --> CF
-    AI --> OR
+    classDef frontend fill:#102A43,stroke:#00D9FF,color:#FFFFFF,stroke-width:2px
+    classDef backend fill:#25164B,stroke:#A78BFA,color:#FFFFFF,stroke-width:2px
+    classDef data fill:#123B36,stroke:#34D399,color:#FFFFFF,stroke-width:2px
+    classDef external fill:#402B16,stroke:#FBBF24,color:#FFFFFF,stroke-width:2px
+    classDef user fill:#123A55,stroke:#38BDF8,color:#FFFFFF,stroke-width:2px
 
-    SERVICES --> RAIL
-    SERVICES --> SMTP
-
-    classDef frontend fill:#0e7490,color:#fff,stroke:#22d3ee
-    classDef backend fill:#1d4ed8,color:#fff,stroke:#60a5fa
-    classDef database fill:#065f46,color:#fff,stroke:#34d399
-    classDef external fill:#78350f,color:#fff,stroke:#fbbf24
-
-    class UI,PAGES,AUTH frontend
-    class API,SERVICES,SECURITY,AI backend
-    class DB,ORM,KNOWLEDGE database
-    class RAIL,GEMINI,CF,OR,SMTP external
+    class WEB,REACT,UI,MAP frontend
+    class API,AUTH,RAIL,PRED,CROWD,TWIN,AI,KNOW backend
+    class ORM,DB data
+    class RR,LLM,SMTP external
+    class USER user
 ```
 
-## Architectural Design Principles
+### Technology Stack
 
-| Principle | Implementation |
-|---|---|
-| Modularity | Separated frontend, backend and data layers |
-| Scalability | Async API and database operations |
-| Reliability | Multi-provider AI fallback |
-| Security | JWT, password hashing and rate limiting |
-| Transparency | Data provenance and unavailable-data states |
-| Maintainability | Modular services and API organization |
-| Extensibility | Independent integration adapters |
+<table>
+<tr>
+<th align="left">Layer</th>
+<th align="left">Technology</th>
+<th align="left">Purpose</th>
+</tr>
+<tr>
+<td rowspan="7"><b>Frontend</b></td>
+<td>Next.js 15.1</td>
+<td>Application framework, App Router, SSR and API proxy</td>
+</tr>
+<tr><td>React 19</td><td>Component-based user interface</td></tr>
+<tr><td>TypeScript 5.7</td><td>Type-safe application development</td></tr>
+<tr><td>Tailwind CSS 3.4</td><td>Utility-first styling</td></tr>
+<tr><td>Framer Motion 11.15</td><td>Interface animations</td></tr>
+<tr><td>Recharts 2.15</td><td>Data visualization</td></tr>
+<tr><td>Lucide React 0.468</td><td>Icon system</td></tr>
+<tr>
+<td rowspan="9"><b>Backend</b></td>
+<td>FastAPI 0.115</td>
+<td>Asynchronous REST API framework</td>
+</tr>
+<tr><td>Python 3.12</td><td>Backend runtime</td></tr>
+<tr><td>SQLAlchemy 2.0</td><td>Asynchronous ORM</td></tr>
+<tr><td>Pydantic 2.10</td><td>Data validation</td></tr>
+<tr><td>Alembic 1.14</td><td>Database migrations</td></tr>
+<tr><td>python-jose 3.3</td><td>JWT token handling</td></tr>
+<tr><td>Passlib 1.7</td><td>Password hashing</td></tr>
+<tr><td>HTTPX 0.28</td><td>Asynchronous HTTP requests</td></tr>
+<tr><td>OpenAI SDK 1.58</td><td>AI provider integration</td></tr>
+<tr>
+<td><b>Infrastructure</b></td>
+<td>Vercel + Render</td>
+<td>Frontend and backend hosting</td>
+</tr>
+<tr>
+<td><b>Database</b></td>
+<td>SQLite / PostgreSQL</td>
+<td>Development and production persistence</td>
+</tr>
+<tr>
+<td><b>AI Integration</b></td>
+<td>Gemini / Cloudflare / OpenRouter</td>
+<td>Multi-provider LLM inference</td>
+</tr>
+<tr>
+<td><b>Railway Data</b></td>
+<td>RailRadar API</td>
+<td>Train-running data and PNR integration</td>
+</tr>
+</table>
 
 ---
 
-# 🔄 How RAILSETU Works
+## 🧠 AI ASSISTANT ARCHITECTURE
 
-The following diagram represents the primary information-processing workflow.
+The RAILSETU AI Assistant is designed around a multi-provider architecture and specialized railway tools.
 
-```mermaid
-flowchart TD
-
-    A["Passenger Request"]
-
-    B["Next.js Frontend"]
-
-    C["FastAPI API Gateway"]
-
-    D["Authentication & Validation"]
-
-    E{"Request Category"}
-
-    F["Railway Data Services"]
-    G["Prediction Engine"]
-    H["Community Intelligence"]
-    I["AI Assistant"]
-    J["Digital Twin"]
-
-    K["External APIs"]
-    L[("Database")]
-    M["Response Processing"]
-    N["Data Provenance"]
-    O["Frontend Visualization"]
-
-    A --> B
-    B --> C
-    C --> D
-    D --> E
-
-    E --> F
-    E --> G
-    E --> H
-    E --> I
-    E --> J
-
-    F --> K
-    F --> L
-
-    G --> L
-    H --> L
-    I --> L
-    J --> L
-
-    K --> M
-    L --> M
-
-    M --> N
-    N --> O
-    O --> A
-```
-
-### Data Transparency
-
-RAILSETU distinguishes between different information categories.
-
-| Data Category | Meaning |
-|---|---|
-| Live | Retrieved from an available external data source |
-| Predicted | Generated through predictive logic |
-| Community Reported | Submitted by passengers |
-| Stored | Retrieved from persistent application data |
-| Unavailable | Information could not be verified or retrieved |
-
-**No fabricated live railway information.**
-
-When a live source is unavailable, the application communicates that limitation rather than presenting invented information.
-
----
-
-# 🤖 AI Intelligence Engine
-
-One of RAILSETU's important architectural components is its multi-provider AI integration.
-
-Rather than depending on a single AI service, the backend supports multiple provider adapters.
-
-## Multi-Provider AI Architecture
+It supports multilingual conversations and routes requests through configured AI providers.
 
 ```mermaid
 flowchart TD
+    A(["Passenger Query"]) --> B["Language & Intent Understanding"]
+    B --> C["AI Assistant Orchestrator"]
+    C --> D{"Select Railway Tool"}
 
-    A["User Message"]
+    D --> T1["Train Information"]
+    D --> T2["PNR Enquiry"]
+    D --> T3["Delay Intelligence"]
+    D --> T4["Station Information"]
+    D --> T5["Journey Assistance"]
+    D --> T6["Other Specialized Tools"]
 
-    B["Railway AI Assistant"]
+    T1 --> E["Railway Services & Data"]
+    T2 --> E
+    T3 --> E
+    T4 --> E
+    T5 --> E
+    T6 --> E
 
-    C["Intent & Context Processing"]
+    E --> F["Contextual Response Generation"]
+    F --> G["Multilingual Answer"]
+    G --> H(["Passenger"])
 
-    D["Railway Tools<br/>15 Specialized Tools"]
+    C --> P["Multi-Provider AI Routing"]
+    P --> P1["Gemini"]
+    P --> P2["Cloudflare"]
+    P --> P3["OpenRouter"]
+    P --> P4["OpenAI"]
 
-    E["AI Provider Orchestrator"]
-
-    F["Google Gemini"]
-    G["Cloudflare AI"]
-    H["OpenRouter"]
-    I["OpenAI"]
-
-    J["Response Validation"]
-    K["Conversation Response"]
-
-    A --> B
-    B --> C
-    C --> D
-    D --> E
-
-    E --> F
-    F -->|Fallback| G
-    G -->|Fallback| H
-    H -->|Fallback| I
-
-    F --> J
-    G --> J
-    H --> J
-    I --> J
-
-    J --> K
-    K --> A
+    classDef main fill:#152B4A,stroke:#00D9FF,color:#FFFFFF,stroke-width:2px
+    classDef tools fill:#2B1D4D,stroke:#A78BFA,color:#FFFFFF
+    classDef providers fill:#143A35,stroke:#34D399,color:#FFFFFF
+    class A,B,C,E,F,G,H main
+    class D,T1,T2,T3,T4,T5,T6 tools
+    class P,P1,P2,P3,P4 providers
 ```
 
-### AI Engineering Features
+### Multi-Provider AI Strategy
 
-- Multi-provider integration.
+The configured provider sequence is:
+
+1. Google Gemini
+2. Cloudflare
+3. OpenRouter
+4. OpenAI
+
+The architecture includes provider fallback, circuit breakers, and parallel hedging mechanisms.
+
+### AI Capabilities
+
+- Multilingual railway assistance.
+- Specialized railway tools.
+- Contextual railway information.
 - Provider fallback architecture.
-- Circuit-breaker support.
-- Parallel hedging.
-- Railway-specific tool integration.
-- Dataset-grounded knowledge retrieval.
-- Multilingual conversational support.
-- Streaming responses through SSE.
-
-### Provider Architecture
-
-| Provider | Role |
-|---|---|
-| Google Gemini | Primary AI provider |
-| Cloudflare AI | Secondary provider |
-| OpenRouter | Tertiary provider |
-| OpenAI | Additional provider |
-
-Provider availability depends on configured credentials and service availability.
+- Dataset-grounded reference answers.
+- Multilingual glossary and railway safety knowledge.
 
 ---
 
-# 🎭 Railway Digital Twin
+## 🎭 RAILWAY DIGITAL TWIN
 
-The Digital Twin component introduces a simulation-oriented perspective to railway operations.
+The Digital Twin introduces a simulation-oriented approach to understanding railway disruptions.
 
-Instead of displaying railway information in isolation, it provides a visualization environment for understanding how delays and disruptions may propagate through a connected railway network.
-
-## Conceptual Simulation Workflow
+Instead of only presenting delay information, it provides a way to visualize how disruptions can propagate through a railway network.
 
 ```mermaid
 flowchart TD
+    A(["Railway Network Data"]) --> B["Digital Twin Engine"]
+    B --> C["Network State Representation"]
+    C --> D["Disruption Input"]
+    D --> E["Delay Propagation Model"]
+    E --> F["Simulation Processing"]
+    F --> G["Network Impact Visualization"]
+    G --> H["Simulation History"]
 
-    A["Railway Network State"]
+    classDef input fill:#123B55,stroke:#38BDF8,color:#FFFFFF
+    classDef engine fill:#2A1B50,stroke:#A78BFA,color:#FFFFFF
+    classDef output fill:#123B36,stroke:#34D399,color:#FFFFFF
 
-    B["Train & Station Information"]
-
-    C["Disruption / Delay Input"]
-
-    D["Simulation Engine"]
-
-    E["Network Relationship Analysis"]
-
-    F["Delay Propagation Model"]
-
-    G["Impact Visualization"]
-
-    H["3D Digital Twin Interface"]
-
-    I["Simulation History"]
-
-    A --> B
-    B --> D
-    C --> D
-
-    D --> E
-    E --> F
-    F --> G
-
-    G --> H
-    H --> I
+    class A,D input
+    class B,C,E,F engine
+    class G,H output
 ```
 
-### Digital Twin Capabilities
+### Digital Twin Highlights
 
-- Railway network representation.
-- Delay propagation visualization.
-- Disruption simulation.
+- Railway delay simulation.
+- Disruption propagation modelling.
 - Network-level impact visualization.
 - Simulation history.
 
-*Note: The Digital Twin is a simulation capability. Its output should not be confused with verified real-world operational forecasts.*
+---
+
+## 📡 DATA FLOW & TRANSPARENCY
+
+A major design principle of RAILSETU is to distinguish between live, predicted, stored, and community-generated information.
+
+```mermaid
+flowchart LR
+    A["External Railway Data"] --> E["Data Processing"]
+    B["Prediction Services"] --> E
+    C["Community Reports"] --> E
+    D["Stored Railway Data"] --> E
+
+    E --> F["Data Validation"]
+    F --> G["Source Classification"]
+    G --> H["API Response"]
+    H --> I["RAILSETU Dashboard"]
+
+    classDef source fill:#17334F,stroke:#38BDF8,color:#FFFFFF
+    classDef process fill:#2A1D4D,stroke:#A78BFA,color:#FFFFFF
+    classDef output fill:#123D36,stroke:#34D399,color:#FFFFFF
+
+    class A,B,C,D source
+    class E,F,G,H process
+    class I output
+```
+
+**Data integrity principles:**
+
+- Every value should retain its source context.
+- Unavailable information should remain explicitly unavailable.
+- Predictions should be distinguishable from live observations.
+- Community reports should not be presented as verified live railway data.
 
 ---
 
-# 🛠️ Technology Stack
-
-RAILSETU combines modern frontend engineering, asynchronous backend development and AI integration.
-
-## Frontend Technologies
-
-| Technology | Version | Purpose |
-|---|---|---|
-| Next.js | 15.1 | Application framework |
-| React | 19 | User interface |
-| TypeScript | 5.7 | Type safety |
-| Tailwind CSS | 3.4 | Styling |
-| Framer Motion | 11.15 | Animations |
-| Recharts | 2.15 | Data visualization |
-| Lucide React | 0.468 | Icons |
-
-## Backend Technologies
-
-| Technology | Version | Purpose |
-|---|---|---|
-| FastAPI | 0.115 | REST API framework |
-| Python | 3.12 | Backend runtime |
-| SQLAlchemy | 2.0 | Async ORM |
-| Pydantic | 2.10 | Data validation |
-| Alembic | 1.14 | Database migrations |
-| python-jose | 3.3 | JWT handling |
-| Passlib | 1.7 | Password hashing |
-| HTTPX | 0.28 | Async HTTP client |
-| OpenAI SDK | 1.58 | AI integration |
-
-## Infrastructure & Integrations
-
-| Service | Technology |
-|---|---|
-| Frontend Deployment | Vercel |
-| Backend Deployment | Render |
-| Database | SQLite / PostgreSQL |
-| AI Integration | Gemini / Cloudflare / OpenRouter / OpenAI |
-| Railway Data | RailRadar API |
-| Email | SMTP |
-
----
-
-# 🌐 Live Deployment
-
-RAILSETU is deployed with an independently hosted frontend and backend.
-
-<details>
-<summary><b>Production Deployment Endpoints</b></summary>
-
-| Component | URL |
-|---|---|
-| Frontend | https://railsetu-amber.vercel.app/ |
-| Backend | https://railsetu-api.onrender.com |
-| Swagger | https://railsetu-api.onrender.com/docs |
-| ReDoc | https://railsetu-api.onrender.com/redoc |
-
-</details>
+## 🌐 LIVE DEPLOYMENT
 
 <div align="center">
 
-### 🚀 Experience RAILSETU
-
-<a href="https://railsetu-amber.vercel.app/">
-<img src="https://img.shields.io/badge/OPEN_LIVE_APPLICATION-0D9488?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-
-<a href="https://railsetu-api.onrender.com/docs">
-<img src="https://img.shields.io/badge/EXPLORE_BACKEND_API-2563EB?style=for-the-badge&logo=fastapi&logoColor=white" />
-</a>
+| Service | Deployment | Status / Access |
+|:---|:---|:---|
+| **Frontend** | [RAILSETU Web Application](https://railsetu-amber.vercel.app/) | Vercel |
+| **Backend** | [RAILSETU API](https://railsetu-api.onrender.com) | Render |
+| **Swagger UI** | [Interactive API Documentation](https://railsetu-api.onrender.com/docs) | Available |
+| **ReDoc** | [API Reference](https://railsetu-api.onrender.com/redoc) | Available |
 
 </div>
 
----
-
-# 📡 API Architecture
-
-The backend exposes RESTful endpoints through FastAPI.
-
-**Local Base URL:**
-
-```text
-http://127.0.0.1:8000/api/v1
-```
-
-## API Modules
-
-| Module | Functionality |
-|---|---|
-| Health | Backend health monitoring |
-| Authentication | Registration, login, verification and sessions |
-| Users | Profiles and dashboard information |
-| Railway | Trains, stations and route information |
-| Tracking | Running status and tracking snapshots |
-| PNR | Passenger PNR enquiries |
-| Prediction | ETA, delay and punctuality predictions |
-| Crowd | Crowd reports, hotspots and alerts |
-| Community | Reports, voting and moderation |
-| Operations | Network analytics and alerts |
-| Digital Twin | Railway simulation and history |
-| Assistant | AI conversations, tools and providers |
-| Journeys | Journey management and subscriptions |
-| Knowledge | Reference information and glossary |
-
-## API Documentation
-
-- [Swagger UI](https://railsetu-api.onrender.com/docs)
-- [ReDoc](https://railsetu-api.onrender.com/redoc)
+> Deployment links are provided for direct access. Live availability may vary depending on hosting and service conditions.
 
 ---
 
-# 🗄️ Database Design
+## 🚀 GETTING STARTED
 
-RAILSETU uses SQLAlchemy asynchronous ORM with support for SQLite during development and PostgreSQL in production.
+Want to explore or run RAILSETU locally?
 
-### Database Characteristics
+Follow these steps.
 
-- 22 database tables.
-- UTC-based timestamps.
-- Data provenance tracking.
-- Idempotent index creation.
-- Seed data for 25 stations.
-- Seed data for 8 trains.
-- Structured railway domain entities.
+### Prerequisites
 
-```mermaid
-flowchart TD
+Make sure the following are installed:
 
-    A["Application Services"]
+- Python 3.12+
+- Node.js 20+
+- npm
+- Git
 
-    B["SQLAlchemy Async ORM"]
-
-    C[("Database")]
-
-    subgraph DOMAIN["RAILWAY DOMAIN"]
-        D["Trains"]
-        E["Stations"]
-        F["Routes"]
-        G["Tracking"]
-    end
-
-    subgraph USERS["USER DOMAIN"]
-        H["Users"]
-        I["Authentication"]
-        J["Favorites"]
-        K["Journeys"]
-    end
-
-    subgraph INTELLIGENCE["INTELLIGENCE DOMAIN"]
-        L["Predictions"]
-        M["Crowd Reports"]
-        N["Community"]
-        O["AI Conversations"]
-        P["Digital Twin"]
-    end
-
-    A --> B
-    B --> C
-
-    C --> D
-    C --> E
-    C --> F
-    C --> G
-
-    C --> H
-    C --> I
-    C --> J
-    C --> K
-
-    C --> L
-    C --> M
-    C --> N
-    C --> O
-    C --> P
-```
-
----
-
-# 🔐 Security Architecture
-
-Security is integrated into the application architecture.
-
-| Security Layer | Implementation |
-|---|---|
-| Authentication | JWT access and refresh tokens |
-| Password Security | bcrypt hashing |
-| Session Management | Refresh token rotation |
-| Access Control | Passenger and administrator roles |
-| Rate Limiting | Per-IP request limiting |
-| Security Headers | CSP and X-Frame-Options |
-| CORS | Configured allowed origins |
-| Production Validation | Startup security guards |
-| Personal Information | PNR information is not persisted |
-
-### Security Highlights
-
-- Environment variables for sensitive configuration.
-- `.env` excluded from Git.
-- Passwords stored as one-way hashes.
-- Access token lifetime: 15 minutes.
-- Refresh token lifetime: 7 days.
-- Refresh token revocation on logout and password reset.
-- Production startup rejects weak JWT secrets.
-- Production startup rejects unsafe debug configuration.
-- Verification-code exposure restricted by production safeguards.
-
-**Important:** Configure production secrets and security settings before deploying your own instance.
-
----
-
-# 💻 Installation & Setup
-
-Want to run RAILSETU locally?
-
-Follow these instructions.
-
-## Prerequisites
-
-Install the following:
-
-| Requirement | Version |
-|---|---|
-| Python | 3.12+ |
-| Node.js | 20+ |
-| npm | Latest compatible version |
-| Git | Latest version |
-
-## 1. Clone the Repository
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/VetrivelRavichandiran/railsetu.git
+git clone https://github.com/VetrivelRavichandiran/RAILSETU.git
 
-cd railsetu
+cd RAILSETU
 ```
 
-## 2. Backend Installation
-
-Navigate to the backend directory.
+### 2. Configure the Backend
 
 ```bash
 cd backend
-```
 
-Create a Python virtual environment.
-
-```bash
 python -m venv venv
 ```
 
-Activate the environment.
+Activate the virtual environment.
 
 **Windows:**
 
@@ -828,33 +528,33 @@ venv\Scripts\activate
 source venv/bin/activate
 ```
 
-Install dependencies.
+Install the dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Configure environment variables.
+Configure environment variables:
+
+```bash
+copy env.example .env
+```
+
+For Linux / macOS:
 
 ```bash
 cp env.example .env
 ```
 
-On Windows PowerShell, if `cp` is unavailable:
+Edit `.env` with the required configuration.
 
-```powershell
-Copy-Item env.example .env
-```
-
-Edit the `.env` file and configure the required credentials.
-
-Initialize the database.
+Initialize the database:
 
 ```bash
 python -c "from app.models import init_db; import asyncio; asyncio.run(init_db())"
 ```
 
-Start the backend server.
+Start the backend:
 
 ```bash
 uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
@@ -866,33 +566,33 @@ Backend:
 http://127.0.0.1:8000
 ```
 
-API Documentation:
+API documentation:
 
 ```text
 http://127.0.0.1:8000/docs
 ```
 
-## 3. Frontend Installation
+### 3. Configure the Frontend
 
-Open another terminal.
+Open a new terminal:
 
 ```bash
 cd frontend
 ```
 
-Install packages.
+Install dependencies:
 
 ```bash
 npm install
 ```
 
-Configure the backend URL in `.env.local`.
+Configure the backend URL in `.env.local`:
 
 ```env
 BACKEND_URL=http://127.0.0.1:8000
 ```
 
-Start the frontend.
+Start the development server:
 
 ```bash
 npm run dev
@@ -904,94 +604,106 @@ Frontend:
 http://localhost:3000
 ```
 
-## 4. Access the Application
+---
 
-Once both servers are running:
+## ⚙️ ENVIRONMENT CONFIGURATION
 
-| Component | Local URL |
-|---|---|
-| Frontend | http://localhost:3000 |
-| Backend | http://127.0.0.1:8000 |
-| Swagger | http://127.0.0.1:8000/docs |
-| ReDoc | http://127.0.0.1:8000/redoc |
+Backend configuration is managed through `backend/.env`.
+
+Refer to `backend/env.example` for the complete configuration list.
+
+| Variable | Purpose |
+|:---|:---|
+| `APP_ENV` | Development or production environment |
+| `DATABASE_URL` | SQLite or PostgreSQL connection |
+| `JWT_SECRET_KEY` | JWT signing secret |
+| `RAILRADAR_API_KEY` | Railway data integration |
+| `GEMINI_API_KEY` | Primary AI provider |
+| `CLOUDFLARE_API_TOKEN` | Secondary AI provider |
+| `OPENROUTER_API_KEY` | Tertiary AI provider |
+| `SMTP_HOST` | Email service host |
+| `SMTP_FROM` | Email sender |
+| `CORS_ORIGINS` | Allowed frontend origins |
+| `SHOW_VERIFICATION_CODE` | Development verification-code display |
+
+### Running Without API Keys
+
+RAILSETU can run without external API keys using available stored railway data.
+
+When live information is unavailable, the application communicates that limitation rather than generating fabricated railway information.
+
+**Important:** Configure real API credentials and production-safe secrets before deploying your own instance.
 
 ---
 
-# ⚙️ Environment Configuration
+## 🔌 API OVERVIEW
 
-Backend configuration is managed through:
+Base URL:
 
 ```text
-backend/.env
+http://127.0.0.1:8000/api/v1
 ```
 
-Refer to `backend/env.example` for the complete configuration.
+| Domain | Capabilities |
+|:---|:---|
+| Health | Service health checks |
+| Authentication | Registration, verification, login, refresh, logout and password reset |
+| Users | Profile, dashboard and preferences |
+| Railway | Train and station search, routes and trains between stations |
+| Tracking | Running status, timeline and snapshots |
+| PNR | PNR enquiry and status |
+| Prediction | ETA, delay and punctuality predictions |
+| Crowd | Crowd reports, hotspots and alerts |
+| Community | Reports, voting, trust scoring and moderation |
+| Operations | Network analytics, delays, stations and alerts |
+| Digital Twin | Delay simulation and propagation |
+| Assistant | Chat, streaming SSE, conversations and tools |
+| Journeys | Journey management, tracking and notifications |
+| Knowledge | Dataset references, glossary and safety rules |
 
-| Environment Variable | Description |
-|---|---|
-| `APP_ENV` | Application environment |
-| `DATABASE_URL` | Database connection |
-| `JWT_SECRET_KEY` | JWT signing secret |
-| `RAILRADAR_API_KEY` | Railway data API credentials |
-| `GEMINI_API_KEY` | Gemini integration |
-| `CLOUDFLARE_API_TOKEN` | Cloudflare AI integration |
-| `OPENROUTER_API_KEY` | OpenRouter integration |
-| `SMTP_HOST` | SMTP server |
-| `SMTP_FROM` | Sender email |
-| `CORS_ORIGINS` | Allowed frontend origins |
-| `SHOW_VERIFICATION_CODE` | Development verification configuration |
+### Interactive API Documentation
 
-### Running Without External API Keys
-
-RAILSETU can start without external API credentials.
-
-In this configuration, the application can serve available stored information while communicating when live information is unavailable.
-
-External data and AI capabilities require their respective credentials and service availability.
+- [Swagger UI](https://railsetu-api.onrender.com/docs)
+- [ReDoc](https://railsetu-api.onrender.com/redoc)
 
 ---
 
-# 🧪 Testing & Validation
+## 🧪 TESTING & VALIDATION
 
-RAILSETU includes a backend test suite with **249 passing tests**, as reported by the project validation.
+<div align="center">
 
-## Backend Testing
+<img src="https://img.shields.io/badge/TEST%20SUITE-249%20PASSING-16A34A?style=for-the-badge&logo=checkmarx&logoColor=white"/>
+
+<br/>
+
+**249 passing tests — as reported by the project test suite.**
+
+</div>
+
+### Backend Testing
+
+Run the backend tests:
 
 ```bash
 cd backend
-```
 
-Run:
-
-```bash
 ./venv/Scripts/python.exe -m pytest tests -q
 ```
 
-On Linux / macOS:
+The test suite covers:
 
-```bash
-python -m pytest tests -q
-```
-
-### Backend Test Coverage
-
-- Authentication and authorization.
-- User registration and verification.
-- Railway domain functionality.
-- Train and station information.
-- Tracking and prediction.
-- Crowd intelligence.
+- Authentication and account workflows.
+- Railway domain services.
+- Train, station and route operations.
+- Tracking, prediction and crowd services.
 - Community reporting.
 - Digital Twin simulation.
-- AI provider routing and fallback.
-- Knowledge retrieval.
-- Startup security guards.
-- Database index creation.
-- Integration smoke tests.
+- AI assistant routing and fallback.
+- Knowledge layer retrieval.
+- Startup safety guards and index creation.
+- Integration smoke tests, including 72 HTTP calls.
 
-The integration suite includes 72 HTTP calls, according to the project testing report.
-
-## Frontend Validation
+### Frontend Validation
 
 TypeScript validation:
 
@@ -1013,247 +725,251 @@ npm test
 
 ---
 
-# 📂 Project Structure
+## 🔐 SECURITY ARCHITECTURE
 
-The project is organized into separate frontend, backend and documentation components.
+Security is integrated into the backend and application workflows.
 
-```text
-RAILSETU/
-│
-├── frontend/
-│   ├── app/
-│   ├── components/
-│   ├── context/
-│   ├── hooks/
-│   ├── lib/
-│   ├── public/
-│   ├── styles/
-│   ├── package.json
-│   └── next.config.js
-│
-├── backend/
-│   ├── app/
-│   │   ├── api/
-│   │   ├── core/
-│   │   ├── models/
-│   │   ├── schemas/
-│   │   ├── services/
-│   │   ├── integrations/
-│   │   └── main.py
-│   │
-│   ├── tests/
-│   ├── requirements.txt
-│   └── env.example
-│
-├── docs/
-│   ├── ARCHITECTURE.md
-│   ├── AI_ASSISTANT.md
-│   ├── API_INTEGRATIONS.md
-│   ├── KNOWLEDGE_LAYER.md
-│   ├── IMPLEMENTATION_PROGRESS.md
-│   ├── TESTING_REPORT.md
-│   ├── EXTERNAL_DEPENDENCIES.md
-│   ├── TECHNOLOGY_DECISIONS.md
-│   └── KNOWN_LIMITATIONS.md
-│
-├── .gitignore
-├── README.md
-└── LICENSE
-```
+| Security Layer | Implementation |
+|:---|:---|
+| Password Protection | bcrypt one-way hashing |
+| Authentication | JWT access and refresh tokens |
+| Access Token | 15-minute lifetime |
+| Refresh Token | 7-day lifetime |
+| Token Management | Refresh token rotation and revocation |
+| Rate Limiting | Per-IP request limiting |
+| Security Headers | CSP, X-Frame-Options and related headers |
+| Authorization | Passenger and administrator roles |
+| CORS | Configured allowed origins |
+| Production Guards | Rejects weak JWT secrets, debug mode and exposed verification codes |
+| PNR Privacy | PNR data is not stored; handled in memory |
 
-*This is a high-level representation of the project organization; individual module names may differ in the actual repository.*
+**Security practices:**
+
+- Environment secrets are excluded from version control.
+- Production configurations must use strong secrets.
+- Refresh tokens are revoked on logout and password reset.
+- Administrative endpoints use role-based protection.
 
 ---
 
-# 🗺️ Development Roadmap
+## 🗄️ DATABASE DESIGN
 
-RAILSETU has been developed through 24 implementation phases.
+RAILSETU uses SQLAlchemy's asynchronous ORM with SQLite for development and PostgreSQL for production.
 
-## Completed Development Milestones
+### Database Characteristics
 
-- [x] Application foundation.
-- [x] FastAPI and Next.js integration.
-- [x] Database architecture.
-- [x] Railway domain implementation.
-- [x] Authentication system.
-- [x] Passenger dashboard.
-- [x] Train discovery.
-- [x] Railway data integration.
+- 22 database tables.
+- UTC timestamps.
+- Data provenance tracking.
+- Idempotent indexes.
+- Seed data containing 25 stations and 8 trains.
+
+```mermaid
+flowchart TB
+    API["FastAPI Services"] --> ORM["SQLAlchemy Async ORM"]
+    ORM --> AUTH["Authentication Data"]
+    ORM --> RAIL["Railway Domain Data"]
+    ORM --> USER["Passenger & Journey Data"]
+    ORM --> CROWD["Community & Crowd Data"]
+    ORM --> KNOW["Knowledge Data"]
+    AUTH --> DB[("Database")]
+    RAIL --> DB
+    USER --> DB
+    CROWD --> DB
+    KNOW --> DB
+
+    classDef service fill:#142D4B,stroke:#38BDF8,color:#FFFFFF
+    classDef domain fill:#281C4A,stroke:#A78BFA,color:#FFFFFF
+    classDef database fill:#123C35,stroke:#34D399,color:#FFFFFF
+
+    class API,ORM service
+    class AUTH,RAIL,USER,CROWD,KNOW domain
+    class DB database
+```
+
+---
+
+## 📚 PROJECT DOCUMENTATION
+
+Detailed technical documentation is maintained in the `docs/` directory.
+
+| Document | Description |
+|:---|:---|
+| [ARCHITECTURE.md](docs/ARCHITECTURE.md) | System architecture and module responsibilities |
+| [AI_ASSISTANT.md](docs/AI_ASSISTANT.md) | AI tools, providers and multilingual support |
+| [API_INTEGRATIONS.md](docs/API_INTEGRATIONS.md) | RailRadar and AI provider integrations |
+| [KNOWLEDGE_LAYER.md](docs/KNOWLEDGE_LAYER.md) | Dataset-grounded reference answers |
+| [IMPLEMENTATION_PROGRESS.md](docs/IMPLEMENTATION_PROGRESS.md) | 24-phase development history |
+| [TESTING_REPORT.md](docs/TESTING_REPORT.md) | Test results and browser verification |
+| [EXTERNAL_DEPENDENCIES.md](docs/EXTERNAL_DEPENDENCIES.md) | Third-party services |
+| [TECHNOLOGY_DECISIONS.md](docs/TECHNOLOGY_DECISIONS.md) | Technology selection rationale |
+| [KNOWN_LIMITATIONS.md](docs/KNOWN_LIMITATIONS.md) | Current limitations and caveats |
+
+---
+
+## 🛣️ DEVELOPMENT ROADMAP
+
+### <img src="https://img.shields.io/badge/COMPLETED-22C55E?style=flat-square"/> Implemented Development Phases
+
+- [x] Application foundation — FastAPI and Next.js.
+- [x] Database and railway domain.
+- [x] Authentication and passenger experience.
+- [x] Train discovery and data integration.
 - [x] Real-time train tracking.
 - [x] Unified railway intelligence map.
 - [x] Predictive ETA and delay intelligence.
 - [x] CrowdSense community reporting.
 - [x] Operations intelligence centre.
 - [x] Railway Digital Twin.
-- [x] Multilingual AI assistant.
-- [x] Smart journey management.
-- [x] Notification preferences.
-- [x] Dataset knowledge layer.
-- [x] Multilingual glossary.
-- [x] Integration and stabilization.
-- [x] Security hardening.
-- [x] Independent validation.
+- [x] AI assistant with 15 tools.
+- [x] Smart journeys and notifications.
+- [x] Full-system integration and hardening.
+- [x] Dataset knowledge layer with multilingual support.
+- [x] Independent validation and stabilization.
 
-## Future Development Opportunities
+### <img src="https://img.shields.io/badge/PLANNED-8B5CF6?style=flat-square"/> Future Improvements
 
-- [ ] Complete Alembic migration files.
-- [ ] Strengthen httpOnly cookie authentication.
-- [ ] Additional Content Security Policy hardening.
-- [ ] Redis-based caching.
-- [ ] WebSocket-based real-time updates.
-- [ ] Seat availability integration.
-- [ ] Fare enquiry integration.
-- [ ] SMS notification integration.
+- [ ] Alembic migration files.
+- [ ] httpOnly cookies and CSP hardening.
+- [ ] Redis caching and WebSocket fan-out.
+- [ ] Seat availability and fare enquiry.
+- [ ] SMS notifications.
 
 ---
 
-# 📚 Documentation
+## 🤝 CONTRIBUTING
 
-Detailed technical documentation is maintained in the `docs/` directory.
+Contributions, suggestions, and improvements are welcome.
 
-| Document | Description |
-|---|---|
-| [Architecture](docs/ARCHITECTURE.md) | System architecture and data flow |
-| [AI Assistant](docs/AI_ASSISTANT.md) | AI tools and provider integrations |
-| [API Integrations](docs/API_INTEGRATIONS.md) | External API integration details |
-| [Knowledge Layer](docs/KNOWLEDGE_LAYER.md) | Dataset-grounded reference system |
-| [Implementation Progress](docs/IMPLEMENTATION_PROGRESS.md) | Development phases |
-| [Testing Report](docs/TESTING_REPORT.md) | Test results and validation |
-| [External Dependencies](docs/EXTERNAL_DEPENDENCIES.md) | External services and dependencies |
-| [Technology Decisions](docs/TECHNOLOGY_DECISIONS.md) | Technology selection rationale |
-| [Known Limitations](docs/KNOWN_LIMITATIONS.md) | Current limitations and constraints |
+To contribute:
 
----
-
-# 🤝 Contributing
-
-Contributions, suggestions and improvements are welcome.
-
-If you are interested in improving railway technology, predictive intelligence or AI-powered public infrastructure, you are welcome to contribute.
-
-### Contribution Workflow
-
-**1. Fork the repository**
-
-**2. Clone your fork**
+1. Fork the repository.
+2. Create a feature branch.
+3. Implement your changes.
+4. Add or update relevant tests.
+5. Commit and push your changes.
+6. Open a Pull Request.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/railsetu.git
-```
+git checkout -b feature/amazing-feature
 
-**3. Create a feature branch**
-
-```bash
-git checkout -b feature/your-feature-name
-```
-
-**4. Commit your changes**
-
-```bash
 git add .
-git commit -m "Add: your feature description"
+
+git commit -m "Add amazing feature"
+
+git push origin feature/amazing-feature
 ```
-
-**5. Push your branch**
-
-```bash
-git push origin feature/your-feature-name
-```
-
-**6. Open a Pull Request**
 
 ### Development Guidelines
 
-- Maintain the existing project architecture.
-- Follow TypeScript strict coding practices.
-- Follow Python PEP 8 conventions.
-- Include tests for new functionality.
-- Avoid committing secrets or credentials.
-- Update documentation when functionality changes.
-- Keep commits clear and descriptive.
+- Follow TypeScript strict-mode conventions.
+- Follow Python PEP 8 guidelines.
+- Add tests for new functionality.
+- Keep documentation updated.
+- Use clear and descriptive commit messages.
 
 ---
 
-# 📄 License
+## 📄 LICENSE
 
-This project is distributed under the MIT License.
+This project is licensed under the MIT License.
 
-See the [LICENSE](LICENSE) file for complete licensing information.
+See the [LICENSE](LICENSE) file for details.
+
+```text
+MIT License
+
+Copyright (c) 2026 RAILSETU
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
 
 ---
 
-# 🙏 Acknowledgments
+## 🙏 ACKNOWLEDGEMENTS
 
-RAILSETU is built upon the work of numerous open-source technologies and external services.
+RAILSETU is made possible by the technologies, services, and communities behind its ecosystem.
 
-Special acknowledgment to:
-
-- **Indian Railways** — Inspiration for building an intelligent railway ecosystem.
-- **RailRadar** — Railway information integration.
-- **Google Gemini** — AI inference.
-- **Cloudflare** — AI infrastructure.
-- **OpenRouter** — Multi-provider AI access.
-- **Next.js** — Modern frontend development.
-- **FastAPI** — High-performance backend development.
-- **SQLAlchemy** — Database abstraction and ORM.
-- **Open-source community** — Tools, libraries and engineering contributions.
+- **Indian Railways** — Inspiration for the railway intelligence platform.
+- **RailRadar** — Railway live-data integration.
+- **Google Gemini, Cloudflare and OpenRouter** — AI inference infrastructure.
+- **Next.js, React and FastAPI** — Application development frameworks.
+- **SQLAlchemy and PostgreSQL** — Data persistence ecosystem.
+- **Open-source community** — Tools, libraries and developer resources.
 
 ---
 
-# 👨‍💻 About the Developer
+## 👨‍💻 DEVELOPER
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VetrivelRavichandiran&theme=react-dark&hide_border=true&area=true" width="100%" />
+<a href="https://github.com/VetrivelRavichandiran">
+  <img src="https://img.shields.io/badge/DEVELOPER-VETRIVEL%20RAVICHANDIRAN-00D9FF?style=for-the-badge&labelColor=10172A" alt="Developer"/>
+</a>
 
-### Vetrivel Ravichandiran
+<br/><br/>
 
-**Electronics and Communication Engineering | AI | Embedded Systems | Software Engineering**
+**Vetrivel Ravichandiran**
 
-I am interested in developing intelligent systems that connect software engineering, artificial intelligence, electronics and real-world infrastructure.
-
-RAILSETU represents my exploration of combining full-stack engineering, AI orchestration, predictive intelligence and railway-domain applications into one unified platform.
+Electronics and Communication Engineering  
+AI • Software Development • Embedded Systems • Wireless Communication
 
 <br/>
 
 <a href="https://github.com/VetrivelRavichandiran">
-<img src="https://img.shields.io/badge/GitHub-VetrivelRavichandiran-181717?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/GitHub-View%20Profile-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/>
+</a>
+
+<a href="https://github.com/VetrivelRavichandiran/RAILSETU">
+  <img src="https://img.shields.io/badge/PROJECT-RAILSETU-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Project Repository"/>
 </a>
 
 </div>
 
 ---
 
-# 📬 Connect & Explore
-
-| Resource | Link |
-|---|---|
-| Developer GitHub | [VetrivelRavichandiran](https://github.com/VetrivelRavichandiran) |
-| Project Repository | [RAILSETU](https://github.com/VetrivelRavichandiran/railsetu) |
-| Live Application | [Launch RAILSETU](https://railsetu-amber.vercel.app/) |
-| Backend API | [FastAPI Server](https://railsetu-api.onrender.com) |
-| API Documentation | [Swagger UI](https://railsetu-api.onrender.com/docs) |
-| Issue Tracking | [GitHub Issues](https://github.com/VetrivelRavichandiran/railsetu/issues) |
-| Discussions | [GitHub Discussions](https://github.com/VetrivelRavichandiran/railsetu/discussions) |
-
----
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:2563EB,50:0F766E,100:020617&section=footer" width="100%" />
+<a href="https://capsule-render.vercel.app/">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00D9FF,50:8B5CF6,100:00D9FF" width="100%" alt=""/>
+</a>
 
 ### 🚆 RAILSETU
 
 **Connecting Journeys. Predicting Tomorrow.**
 
-*Building a smarter, more connected railway experience through AI and engineering.*
+*One platform. Connected intelligence. Smarter railway experiences.*
 
 <br/>
 
-⭐ If you find RAILSETU interesting, consider giving the repository a star!
+<a href="https://railsetu-amber.vercel.app/">
+  <img src="https://img.shields.io/badge/LAUNCH%20LIVE%20PLATFORM-00D9FF?style=for-the-badge&logo=vercel&logoColor=07111F" alt="Launch RAILSETU"/>
+</a>
 
-<br/>
+<a href="https://github.com/VetrivelRavichandiran/RAILSETU">
+  <img src="https://img.shields.io/badge/EXPLORE%20SOURCE-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore Source"/>
+</a>
 
-[⬆ Back to Top](#-railsetu)
+<br/><br/>
+
+[⬆ Back to Top](#railsetu)
+
+<sub>Designed and developed by Vetrivel Ravichandiran · 2026</sub>
 
 </div>

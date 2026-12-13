@@ -1,116 +1,185 @@
-# Security Policy
+# 🔐 RAILSETU — Security Policy
 
-## 🔒 Security First
+**Security is a fundamental part of RAILSETU.**
 
-RAILSETU handles user authentication, personal data, and integrates with multiple external APIs. We take the security of our users and their data seriously.
+RAILSETU is an open-source railway intelligence platform that integrates user authentication, application data, and external services. We recognize the importance of protecting user information, maintaining service integrity, and addressing security vulnerabilities responsibly.
 
-## 🛡️ Supported Versions
-
-| Version | Supported          |
-| ------- | ------------------ |
-| main    | :white_check_mark: |
-| < main  | :x:                |
-
-## 🐛 Reporting a Vulnerability
-
-If you discover a security vulnerability, **please do NOT open a public issue**. Instead, report it privately so we can address it before it becomes a public concern.
-
-### How to Report
-
-1. **Open a private security advisory** via GitHub:
-   - Go to the [Security tab](../../security/advisories) of the repository
-   - Click "Report a vulnerability"
-   - Provide a detailed description of the issue
-
-2. **Or contact the maintainers directly** via a private GitHub message.
-
-### What to Include
-
-- A clear description of the vulnerability
-- Steps to reproduce the issue
-- Affected components/versions
-- Potential impact
-- Suggested fix (if you have one)
-- Any relevant logs or screenshots
-
-### Response Timeline
-
-- **Acknowledgment**: Within 48 hours
-- **Initial assessment**: Within 5 business days
-- **Fix development**: As soon as possible
-- **Disclosure**: After a fix is available and users have been notified
-
-## ✅ Security Practices
-
-RAILSETU implements the following security measures:
-
-### Authentication & Authorization
-
-- **JWT-based authentication** with secure token rotation
-- **Password hashing** using bcrypt
-- **Email verification** for new accounts
-- **Password reset** with secure token expiry
-- **Role-based access control** (passenger/admin)
-- **Session management** with refresh token rotation
-
-### Data Protection
-
-- **Environment variables** for all secrets and API keys
-- **No secrets in source code** or version control
-- **SQL injection prevention** via SQLAlchemy ORM
-- **Input validation** using Pydantic models
-- **CORS configuration** for frontend-backend communication
-- **Rate limiting** on sensitive endpoints
-
-### API Security
-
-- **HTTPS only** in production
-- **Secure headers** (HSTS, X-Frame-Options, etc.)
-- **Request validation** on all endpoints
-- **Error handling** that doesn't leak sensitive information
-- **Production startup guards** that reject weak JWT secrets and debug modes
-
-### External Integrations
-
-- **Multi-provider AI** with circuit breakers and fallbacks
-- **API key isolation** — each provider key is separate
-- **No data persistence** of sensitive user queries without consent
-- **Rate limiting** on external API calls
-
-### Code Quality
-
-- **Static type checking** with TypeScript and Pydantic
-- **Comprehensive test suite** (249+ tests)
-- **Dependency scanning** for known vulnerabilities
-- **Linting** with ESLint and Ruff/Black
-
-## 🚫 Prohibited
-
-- Committing API keys, tokens, or credentials to the repository
-- Disabling authentication or security checks in production
-- Logging sensitive data (passwords, tokens, PII)
-- Exposing internal error details to end users
-
-## 🔄 Security Updates
-
-Security updates will be announced via:
-
-- GitHub Security Advisories
-- Release notes
-- The project's changelog
-
-## 📜 Compliance
-
-RAILSETU follows industry best practices for:
-
-- OWASP Top 10 web application security risks
-- Python and Node.js security guidelines
-- Secure API design principles
-
-## 🙏 Acknowledgments
-
-We thank all security researchers who responsibly disclose vulnerabilities. Your contributions help keep RAILSETU safe for everyone.
+We appreciate the security research community and welcome responsible vulnerability disclosures.
 
 ---
 
-*Last updated: December 2026*
+## 🛡️ Supported Versions
+
+Security fixes are prioritized for the latest actively maintained version.
+
+| Version | Security Support |
+|:---|:---:|
+| `main` | ✅ Supported |
+| Older versions | ❌ Not actively supported |
+
+Users are encouraged to run the latest available version.
+
+---
+
+## 🚨 Reporting a Security Vulnerability
+
+**Please do not disclose security vulnerabilities through public GitHub issues, discussions, or pull requests.**
+
+Public disclosure before a vulnerability is addressed could expose users and infrastructure to unnecessary risks.
+
+We encourage responsible disclosure through GitHub's private vulnerability reporting mechanism.
+
+### How to Report
+
+1. Visit the [RAILSETU Security Advisories](https://github.com/VetrivelRavichandiran/RAILSETU/security/advisories) page.
+2. Select **Report a vulnerability**, if private vulnerability reporting is enabled.
+3. Provide a clear description of the issue and its potential impact.
+4. Include reproduction steps and supporting technical evidence.
+
+If private vulnerability reporting is unavailable, contact a repository maintainer through an appropriate private GitHub communication channel.
+
+### Information to Include
+
+Please provide as much of the following information as possible:
+
+- Description of the vulnerability.
+- Steps required to reproduce the issue.
+- Affected components, endpoints, or versions.
+- Potential security impact and attack scenario.
+- Proof of concept, if available.
+- Suggested mitigation or remediation.
+- Relevant logs, screenshots, or technical evidence.
+
+Please avoid including real passwords, API keys, access tokens, or other sensitive user information in your report.
+
+---
+
+## ⏱️ Vulnerability Response Process
+
+We aim to handle responsible disclosures promptly and transparently.
+
+| Stage | Target Timeline |
+|:---|:---|
+| Initial acknowledgment | Within 48 hours |
+| Preliminary assessment | Within 5 business days |
+| Remediation | Based on severity and complexity |
+| Security disclosure | After an appropriate fix or mitigation is available |
+
+These are response targets, not guaranteed resolution deadlines. Critical vulnerabilities will receive priority.
+
+---
+
+## 🔒 Security Practices
+
+RAILSETU follows secure development principles across its application, backend services, database integrations, and external API connections.
+
+The following are the security controls identified for the project.
+
+### 1. Authentication & Authorization
+
+- JWT-based authentication.
+- Password hashing using bcrypt.
+- Email verification for new accounts.
+- Secure password reset token expiry.
+- Role-based access control for passenger and administrator roles.
+- Refresh-token and session management.
+
+### 2. Data Protection
+
+- Environment variables for sensitive configuration and API credentials.
+- No intentional storage of secrets in source code.
+- SQLAlchemy ORM-based database interactions.
+- Input validation using Pydantic models.
+- Configured Cross-Origin Resource Sharing (CORS).
+- Protection of sensitive information in application logs.
+
+### 3. API & Infrastructure Security
+
+- HTTPS for production communication.
+- Request validation across API endpoints.
+- Controlled error responses to avoid exposing internal implementation details.
+- Secure production configuration.
+- Protection against common injection and unauthorized access risks.
+- Appropriate security headers and rate limiting where configured.
+
+### 4. External Integrations
+
+RAILSETU integrates with external railway data services and AI providers.
+
+Our security approach includes:
+
+- Separate configuration for external API credentials.
+- Environment-based API key management.
+- Provider fallback and failure-handling mechanisms.
+- Controlled external API communication.
+- Careful handling of user-provided queries and application data.
+
+Sensitive information should not be transmitted to external services unnecessarily.
+
+### 5. Code Quality & Testing
+
+The project uses modern development tools and validation practices, including:
+
+- TypeScript for frontend type safety.
+- Pydantic for backend data validation.
+- Automated application testing.
+- ESLint for frontend code quality.
+- Ruff and Black for Python code quality and formatting.
+
+---
+
+## 🚫 Security Restrictions
+
+The following practices are prohibited in the RAILSETU development environment:
+
+- Committing API keys, passwords, tokens, or private credentials.
+- Exposing environment configuration files containing secrets.
+- Disabling authentication or authorization checks in production.
+- Logging passwords, access tokens, or sensitive personal information.
+- Exposing internal stack traces or confidential implementation details to users.
+- Using production credentials in public examples or demonstrations.
+- Introducing intentionally vulnerable dependencies or code.
+
+Contributors should review their changes for security implications before submitting pull requests.
+
+---
+
+## 🔄 Security Updates & Disclosure
+
+Security-related updates and important vulnerability announcements may be published through:
+
+- [GitHub Security Advisories](https://github.com/VetrivelRavichandiran/RAILSETU/security/advisories)
+- GitHub release announcements.
+- Project changelog and release documentation.
+
+Users are encouraged to monitor the repository for important security updates.
+
+---
+
+## 📋 Security Standards & References
+
+RAILSETU uses established security guidance as a reference for secure application development:
+
+- [OWASP Top 10](https://owasp.org/www-project-top-ten/)
+- [OWASP API Security Top 10](https://owasp.org/www-project-api-security/)
+- [Python Security Documentation](https://docs.python.org/3/library/security_warnings.html)
+- [Node.js Security Best Practices](https://nodejs.org/en/learn/getting-started/security-best-practices)
+- [GitHub Security Advisories](https://docs.github.com/en/code-security/security-advisories)
+
+These references guide development practices and do not constitute a claim of formal security certification or compliance.
+
+---
+
+## 🙏 Security Acknowledgments
+
+We sincerely appreciate security researchers, developers, and responsible contributors who help identify potential vulnerabilities.
+
+Responsible disclosure helps us strengthen RAILSETU and build a safer, more reliable platform for its users.
+
+**Thank you for helping keep RAILSETU secure.**
+
+---
+
+<sub>Maintained by the RAILSETU development team.</sub>
+
+<sub>Last updated: December 2026</sub>

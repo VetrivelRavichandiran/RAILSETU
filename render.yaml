@@ -1,0 +1,50 @@
+# ============================================================
+# RAILSETU Backend — Render Configuration
+# ============================================================
+# Deploy to: https://railsetu-api.onrender.com
+# See: https://render.com/docs/blueprint-spec
+# ============================================================
+
+services:
+  # -----------------------------------------------------------
+  # Backend API Service
+  # -----------------------------------------------------------
+  - type: web
+    name: railsetu-api
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.0
+      - key: DATABASE_URL
+        fromDatabase:
+          name: railsetu-db
+          property: connectionString
+      - key: SECRET_KEY
+        generateValue: true
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: 10000
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_ALGORITHM
+        value: HS256
+      - key: ACCESS_TOKEN_EXPIRE_MINUTES
+        value: 30
+      - key: REFRESH_TOKEN_EXPIRE_DAYS
+        value: 7
+      - key: EMAIL_ENABLED
+        value: false
+      - key: DEBUG
+        value: "false"
+    healthCheckPath: /health
+    autoDeploy: false
+    plan: free
+
+databases:
+  - name: railsetu-db
+    databaseName: railsetu
+    user: railsetu
+    plan: free
